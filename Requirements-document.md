@@ -1,6 +1,4 @@
-# Requirements
-
-## Functional Requirements
+# Functional Requirements
 
 1. User Account Management
 * User registration and login
@@ -22,7 +20,7 @@
 * Search media by title
 * Browse and discover new media based on recommendations
 
-## Non-Functional Requirements
+# Non-Functional Requirements
 
 1. Performance
 * Fast loading times
@@ -44,7 +42,7 @@
 * Support for major operating systems (Windows, Linux, macOS)
 * Responsive design for various screen sizes and orientations
 
-## Future Enhancements
+# Future Enhancements
 * Integration with popular media platforms for automatic updates
 * Gamification features, such as achievements, badges or challenges
 * Localization and internationalization support for multiple languages and regions
