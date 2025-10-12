@@ -25,7 +25,8 @@
 
 Thanks to experience, the user stories were created such that they are: Independent, Negotiable, Valuable to users or customers, Estimable, Small, Testable (INVEST). Priorities are from 1 to 3, where 1 represents high, 2 is medium and 3 is low. When assigning the priorities we kept in mind the idea of creating an MVP first and then adding extra functionalities.
 
-TODO: Planning poker
+# Planning Poker
+![Please contact a contributor of this project!](https://github.com/Andrei137/media-master/blob/main/diagrams/planning_poker.png)
 
 # Project Backlog
 
