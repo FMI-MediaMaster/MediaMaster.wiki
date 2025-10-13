@@ -76,7 +76,7 @@
 
     1.5. Obtain data from the [Metacritic](https://www.metacritic.com/) API
 
-## EPIC 7 - Miscellanous
+## EPIC 6 - Miscellanous
 
 1. Error report system
     
