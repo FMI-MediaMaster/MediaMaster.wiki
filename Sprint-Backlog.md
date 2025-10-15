@@ -70,7 +70,7 @@
 
     1.2. Obtain data from the [TMDB](https://www.themoviedb.org/) API
 
-    1.3. Obtain data from the [MyAnimeList](https://myanimelist.net/) API
+    1.3. Obtain data from the [Anilist](https://anilist.co/) API
 
     1.4. Obtain data from the [Trakt](https://trakt.tv/) API
 
