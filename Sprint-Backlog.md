@@ -4,7 +4,7 @@
 1.1. Sign up  
 1.2. Sign out  
 1.3. Test functionalities  
-1.4. Encrypt user credentials are stored in the database  
+1.4. Encrypt user credentials stored in the database  
 1.5. Error handling  
 
 ### 2. Log in
