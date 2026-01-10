@@ -193,7 +193,7 @@ Thanks to experience, the user stories were created such that they are: Independ
 
 
 
-## EPIC 5 - Product Delivery Process
+## EPIC 7 - Product Delivery Process
 
 1. Ensure all backend services of the MediaMaster application are up and properly interconnected
 
@@ -213,7 +213,7 @@ Thanks to experience, the user stories were created such that they are: Independ
 
 
 
-## EPIC 7 - Miscellanous
+## EPIC 8 - Miscellanous
 
 1. Error report system
     
