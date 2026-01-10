@@ -52,10 +52,10 @@
 1.3. Obtain data from the [Anilist](https://anilist.co/) GraphQL API  
 
 ### 2. Obtain **import** data
-1.1. Obtain collection from [Steam](https://store.steampowered.com/)  
-1.2. Obtain collection from [Hardcover](https://hardcover.app/)  
-1.3. Obtain collection from [Trackt](https://trakt.tv/)  
-1.4. Obtain collection from [MyAnimeList](https://myanimelist.net/)  
+2.1. Obtain collection from [Steam](https://store.steampowered.com/)  
+2.2. Obtain collection from [Hardcover](https://hardcover.app/)  
+2.3. Obtain collection from [Trackt](https://trakt.tv/)  
+2.4. Obtain collection from [MyAnimeList](https://myanimelist.net/)  
 
 
 
@@ -64,6 +64,7 @@
 ### 1. Ensure all backend services of the MediaMaster application are up and properly interconnected
 ### 2. Enable each metadata external service to run independently, ensuring modular and isolated operation
 ### 3. Enable each import external service to run independently, ensuring modular and isolated operation
+### 4. Test
 
 
 ## EPIC 6 - Miscellanous
