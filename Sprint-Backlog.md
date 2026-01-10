@@ -12,10 +12,6 @@
 2.2. Check correctness of credentials  
 2.3. Error handling  
 
-### 3. Guest accounts
-3.1. Create guest account functionality with limited access   
-3.2. Test guest account functionality and limitations  
-
 
 
 ## EPIC 2 - Library + Wishlist
