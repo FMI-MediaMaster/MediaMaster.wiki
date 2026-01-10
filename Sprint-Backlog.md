@@ -54,7 +54,7 @@
 ### 2. Obtain **import** data
 2.1. Obtain collection from [Steam](https://store.steampowered.com/)  
 2.2. Obtain collection from [Hardcover](https://hardcover.app/)  
-2.3. Obtain collection from [Trackt](https://trakt.tv/)  
+2.3. Obtain collection from [Trakt](https://trakt.tv/)  
 2.4. Obtain collection from [MyAnimeList](https://myanimelist.net/)  
 
 
