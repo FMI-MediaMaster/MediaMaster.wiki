@@ -62,9 +62,13 @@
 ## EPIC 5 - Product Delivery Process
 
 ### 1. Ensure all backend services of the MediaMaster application are up and properly interconnected
+1.1. Unite all services through Nginx to simplify frontend interactions and routing  
 ### 2. Enable each metadata external service to run independently, ensuring modular and isolated operation
 ### 3. Enable each import external service to run independently, ensuring modular and isolated operation
-### 4. Test
+### 4. Provide a Node.js server template from which all other backend services are instantiated
+### 5. Publish each service as a Docker container on Docker Hub and GitHub for easy deployment
+### 6. Provide a TypeScript package template for npm, with packages published on both npm and GitHub
+### 7. Implement automated tests for each service endpoint to ensure functionality and reliability
 
 
 ## EPIC 6 - Miscellanous
